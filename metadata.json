@@ -1,0 +1,8 @@
+{
+  "name": "CREATIVE APES | Premium Social Portfolio",
+  "description": "A high-end, immersive Social Media Manager portfolio featuring advanced AI creative tools powered by Gemini and Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
